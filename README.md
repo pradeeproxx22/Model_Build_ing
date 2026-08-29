@@ -7,7 +7,7 @@ A simple web app that generates images from text prompts using the Hugging Face 
 
 ## 🚀 Try it live
 
-👉 **[Click here to use the AI Image Generator]( https://image-generator-using-huggingface-api.onrender.com)**
+👉 **[Click here to use the Ai Image Generator]( https://image-generator-using-huggingface-api.onrender.com)**
 
 > Note: The app is hosted on Render's free tier, so it may take 30-50 seconds to wake up if it hasn't been used recently. Please be patient on your first request!
 
