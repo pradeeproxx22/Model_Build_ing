@@ -1,2 +1,2 @@
-# Model_Build_ing
-Going to Make ML, Deep Learning and so on models. 😉 
+# Image Generator using Hugging face API 
+This is a simple generator using Huggingface API. you can generate images by entering images by entering short description of the image or by entering a keyword. 
