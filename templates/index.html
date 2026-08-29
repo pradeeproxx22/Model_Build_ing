@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Image Generator</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="page">
+        <div class="card">
+            <h1>AI Image Generator</h1>
+            <p>Create images using AI</p>
+
+            <textarea
+                id="prompt"
+                placeholder="Describe the image you want..."
+                rows="5"></textarea>
+
+            <button id="generateBtn">
+                <span class="btn-label">Generate Image</span>
+            </button>
+
+            <div id="result"></div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
